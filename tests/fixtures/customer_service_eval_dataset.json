@@ -1,0 +1,113 @@
+[
+  {
+    "id": "basic_all_entities",
+    "text": "客服：您好，请提供姓名张三，手机号13800138000，地址上海市浦东新区世纪大道100号。",
+    "entities": [
+      {
+        "type": "name",
+        "value": "张三"
+      },
+      {
+        "type": "phone",
+        "value": "13800138000"
+      },
+      {
+        "type": "address",
+        "value": "上海市浦东新区世纪大道100号"
+      }
+    ]
+  },
+  {
+    "id": "hyphenated_phone_and_plain_address",
+    "text": "客服：请核对联系人信息。客户：我叫王小明，电话 138-0013-8000，收货地址深圳市南山区科技园科苑路15号。",
+    "entities": [
+      {
+        "type": "name",
+        "value": "王小明"
+      },
+      {
+        "type": "phone",
+        "value": "138-0013-8000"
+      },
+      {
+        "type": "address",
+        "value": "深圳市南山区科技园科苑路15号"
+      }
+    ]
+  },
+  {
+    "id": "spaced_phone_and_plain_address",
+    "text": "客服：为了处理退款，请提供联系电话。客户：手机号 138 0013 8000，住址北京市朝阳区酒仙桥路10号。",
+    "entities": [
+      {
+        "type": "phone",
+        "value": "138 0013 8000"
+      },
+      {
+        "type": "address",
+        "value": "北京市朝阳区酒仙桥路10号"
+      }
+    ]
+  },
+  {
+    "id": "dialog_without_pii",
+    "text": "客服：您好，本次工单已升级处理，预计48小时内回复，请保持电话畅通。",
+    "entities": []
+  },
+  {
+    "id": "recipient_name_and_phone",
+    "text": "客户：收件人李四，电话13800138001。客服：好的，已为您登记。",
+    "entities": [
+      {
+        "type": "name",
+        "value": "李四"
+      },
+      {
+        "type": "phone",
+        "value": "13800138001"
+      }
+    ]
+  },
+  {
+    "id": "country_code_phone_and_address",
+    "text": "客服：请核对，联系人王五，电话是+86 13800138000，地址广州天河区体育西路101号。",
+    "entities": [
+      {
+        "type": "name",
+        "value": "王五"
+      },
+      {
+        "type": "phone",
+        "value": "+86 13800138000"
+      },
+      {
+        "type": "address",
+        "value": "广州天河区体育西路101号"
+      }
+    ]
+  },
+  {
+    "id": "explicit_residence_address",
+    "text": "客服：请提供住址。客户：住址：成都市武侯区天府大道北段1700号。",
+    "entities": [
+      {
+        "type": "address",
+        "value": "成都市武侯区天府大道北段1700号"
+      }
+    ]
+  },
+  {
+    "id": "compound_surname_name_and_phone",
+    "text": "客户：姓名欧阳娜娜，手机号13800138000。",
+    "entities": [
+      {
+        "type": "name",
+        "value": "欧阳娜娜"
+      },
+      {
+        "type": "phone",
+        "value": "13800138000"
+      }
+    ]
+  }
+]

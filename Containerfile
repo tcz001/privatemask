@@ -1,0 +1,13 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY app ./app
+
+ENV MASKING_HOST=0.0.0.0
+ENV MASKING_PORT=8080
+ENV PYTHONUNBUFFERED=1
+
+EXPOSE 8080
+
+CMD ["python", "-m", "app.server"]
